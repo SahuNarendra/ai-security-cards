@@ -158,4 +158,4 @@ If you reuse the cards, credit "AI Security Cards by Narendra Sahu" and link to 
 
 ## Author
 
-Made by Narendra Sahu. To cite the project, see [CITATION.cff](CITATION.cff).
+[Narendra Sahu](https://www.linkedin.com/in/nscyb/). This is a personal project. Views are my own and do not represent any employer or client.

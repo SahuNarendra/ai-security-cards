@@ -1,4 +1,4 @@
-# Contributing to Tradecraft Deck
+# Contributing to AI Security Cards
 
 The most useful contributions are corrections to existing cards and well-sourced new cards.
 

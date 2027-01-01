@@ -1,7 +1,7 @@
 {
-  "name": "Tradecraft Deck",
-  "short_name": "Tradecraft Deck",
-  "description": "A free offline learning card game about AI security: sourced cards and a daily quiz.",
+  "name": "AI Security Cards",
+  "short_name": "AI Sec Cards",
+  "description": "Free security cards that work fully offline: the AI attacks and defences of 2026, and five questions a day.",
   "lang": "en-GB",
   "start_url": "./index.html",
   "scope": "./",

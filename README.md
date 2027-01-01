@@ -1,10 +1,12 @@
-# Tradecraft Deck
+# AI Security Cards
 
-**AI security flashcards for working defenders.** 117 short, sourced cards on real AI-driven incidents, AI cyber models, attack frameworks, the OWASP LLM and Agentic Top 10 lists, MCP and defensive practice, with 120 scenario questions that ask what you would do at work.
+**AI security cards for offline travel.**
+
+I built this for security people who want to use their travel time well. It works fully offline on your phone or laptop, so you can go through it on a flight. 117 short cards on the AI attacks and defences of 2026, each one linked to its source, and five questions a day. Free, no login, no tracking.
 
 ![Four phone screens from the game: the home screen with its decks and today's draw, a card about the EchoLeak incident, an answered question with its explanation and the lesson from the card, and a 5 out of 5 result screen](docs/hero.png)
 
-**Play it on your phone:** open `https://SahuNarendra.github.io/tradecraft-deck/` once while you are online, then add it to your home screen. In Safari tap Share, then Add to Home Screen. In Chrome open the menu and choose Install app. From then on it opens with no connection, for example on a flight, and your progress stays on the device. (The link is live when GitHub Pages is enabled for this repository.)
+**Play it on your phone:** open `https://SahuNarendra.github.io/ai-security-cards/` once while you are online, then add it to your home screen. In Safari tap Share, then Add to Home Screen. In Chrome open the menu and choose Install app. From then on it opens with no connection, for example on a flight, and your progress stays on the device. (The link is live when GitHub Pages is enabled for this repository.)
 
 **On a laptop:** use the same link, or download [`index.html`](index.html) and open it in any modern browser. That one file is the whole game. No account, no tracking, no build step. Keys 1 to 4 answer, Space flips and moves on.
 
@@ -20,7 +22,7 @@ It assumes working security knowledge. It is not an introduction to security or 
 
 ## What is inside
 
-Content version 2027.01d, app v0.10: 9 decks, 117 cards, 120 questions, 145 linked sources (24 marked as secondary reporting).
+Content version 2027.01d, app v0.11: 9 decks, 117 cards, 120 questions, 145 linked sources (24 marked as secondary reporting).
 
 | Deck | Code | Cards | Questions |
 | --- | --- | ---: | ---: |
@@ -135,7 +137,7 @@ None of this is promised by a date.
 
 ## Disclaimer
 
-Tradecraft Deck is a personal project by Narendra Sahu. Views are the author's own and do not represent any employer or client.
+AI Security Cards is a personal project by Narendra Sahu. Views are the author's own and do not represent any employer or client.
 
 It is not affiliated with or endorsed by OWASP, MITRE or any company named on a card. Names of products, companies and frameworks belong to their owners and are used only to describe events and published guidance.
 
@@ -146,7 +148,7 @@ Cards describe attacks for defence and learning only. They contain no working ex
 - Code (`index.html` outside the card data, `tools/`, `sw.js`, the workflow): MIT.
 - Card text, questions and explanations: Creative Commons Attribution 4.0 International (CC BY 4.0).
 
-If you reuse the cards, credit "Tradecraft Deck by Narendra Sahu" and link to this repository.
+If you reuse the cards, credit "AI Security Cards by Narendra Sahu" and link to this repository.
 
 ## Author
 

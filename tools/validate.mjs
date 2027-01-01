@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Tradecraft Deck content validator. No dependencies. Node 18 or later.
+// AI Security Cards content validator. No dependencies. Node 18 or later.
 // Usage: node tools/validate.mjs [path/to/index.html]
 // Reads the U (sources), DECKS and CARDS literals out of index.html and checks them.
 // Exits with code 1 if any check fails.
@@ -151,7 +151,7 @@ for (const d of DECKS) if (perDeck[d.k].cards === 0) err("deck " + d.k + " has n
 const ver = /Content version ([^,<]+), app (v[0-9.]+)/.exec(html);
 const pct = (n) => (questions ? Math.round((100 * n) / questions) : 0) + "%";
 
-console.log("Tradecraft Deck validation: " + file);
+console.log("AI Security Cards validation: " + file);
 if (ver) console.log("Content version " + ver[1] + ", app " + ver[2]);
 console.log("");
 console.log("Decks:     " + DECKS.length);

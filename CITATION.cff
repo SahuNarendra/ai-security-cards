@@ -1,12 +1,12 @@
 cff-version: 1.2.0
-message: "If you use Tradecraft Deck in teaching, training or writing, please cite it as below."
-title: "Tradecraft Deck"
+message: "If you use AI Security Cards in teaching, training or writing, please cite it as below."
+title: "AI Security Cards"
 abstract: "A free offline learning card game about AI security for security professionals. Sourced cards and scenario questions on AI-driven incidents, AI cyber models, AI attack frameworks, breaches and supply chain, the OWASP Agentic and LLM Top 10 lists, MCP security and defensive practice."
 type: software
 authors:
   - family-names: "Sahu"
     given-names: "Narendra"
-version: "0.10"
+version: "0.11"
 keywords:
   - "AI security"
   - "security education"

@@ -9,13 +9,13 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="Tradecraft">
-<title>Tradecraft Deck: daily AI security cards</title>
-<meta name="description" content="Free, offline card decks on how AI is changing attack and defence: 2026 incidents, AI cyber models, agentic attack frameworks, OWASP risks, a defender's playbook and the post-quantum deadlines. Every card links its sources.">
-<meta property="og:title" content="Tradecraft Deck: daily cards on AI-era attack and defence">
-<meta property="og:description" content="Sourced cards and a five-card daily draw on AI-driven attacks and defences. One offline page, no account, no tracking.">
+<meta name="apple-mobile-web-app-title" content="AI Sec Cards">
+<title>AI Security Cards: offline, for travel</title>
+<meta name="description" content="Free security cards that work fully offline on your phone or laptop: the AI attacks and defences of 2026, post-quantum deadlines, and five questions a day. Every card links its sources.">
+<meta property="og:title" content="AI Security Cards: offline, for travel">
+<meta property="og:description" content="Works fully offline, so you can use it on a flight. Sourced cards and five questions a day. No login, no tracking.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='5' fill='%230A0F24'/%3E%3Cpath d='M12 4 6 6.5v5c0 4 2.6 6.8 6 8 3.4-1.2 6-4 6-8v-5L12 4z' fill='none' stroke='%23FFB02E' stroke-width='1.8'/%3E%3C/svg%3E">
-<meta name="claude:search" content="Tradecraft Deck is a set of security knowledge cards with a daily quiz. You open a colour-coded deck, such as AI-driven incidents, the AI cyber models of 2026, the OWASP agentic risks or post-quantum cryptography, and read one card at a time: what happened, how, and the lesson, each with its sources. A daily draw of five face-down question cards uses spaced repetition, with XP, ranks, a streak and a result you can copy. Dark or light mobile layout with collectible-style cards and soft sound effects, like a flashcard or trivia card game.">
+<meta name="claude:search" content="AI Security Cards is a set of security knowledge cards with a daily quiz. You open a colour-coded deck, such as AI-driven incidents, the AI cyber models of 2026, the OWASP agentic risks or post-quantum cryptography, and read one card at a time: what happened, how, and the lesson, each with its sources. A daily draw of five face-down question cards uses spaced repetition, with XP, ranks, a streak and a result you can copy. Dark or light mobile layout with collectible-style cards and soft sound effects, like a flashcard or trivia card game.">
 <style>
   :root{color-scheme:dark;--sky:#0A0F24;--panel:#161D45;--panel2:#1F2857;--line:#3A4585;--edge:#8492E0;--ink:#F4F6FF;--dim:#C3CAEA;
     --amber:#FFB02E;--amber-deep:#E89A2B;--acc:#FFC46E;--mint:#5EEAA5;--coral:#FF7A6E;--deck:#FFB02E;--on-deck:#0B1022;--tint:14%;
@@ -46,7 +46,7 @@
 </style>
 </head>
 <body>
-<noscript><p style="padding:18px">Tradecraft Deck needs JavaScript to run.</p></noscript>
+<noscript><p style="padding:18px">AI Security Cards needs JavaScript to run.</p></noscript>
 <main class="wrap">
 
   <!-- HOME -->
@@ -77,7 +77,7 @@
   </style>
   <section id="home" class="screen on">
     <div class="topbar" style="align-items:flex-start">
-      <div><h1 tabindex="-1">Tradecraft Deck</h1><span class="dim small">Daily cards on AI-era attack and defence. Sourced, free, offline.</span></div>
+      <div><h1 tabindex="-1">AI Security Cards</h1><span class="dim small">Built for offline travel. Works on a flight.</span></div>
       <span style="display:flex;gap:8px"><button id="thmBtn" class="ghost icon" aria-label="Light theme" aria-pressed="false"></button>
       <button class="ghost icon snd" aria-label="Sound" aria-pressed="false"></button></span>
     </div>
@@ -106,9 +106,9 @@
     <button id="tlBtn" class="ghost" style="margin-top:10px">Timeline: put four events in order</button>
     <details>
       <summary>About and sources</summary>
-      <p class="small dim">Made by Narendra Sahu as a personal project. Views are the author's own. Not affiliated with or endorsed by OWASP, MITRE or any company named on a card. Cards describe attacks for defence and learning only.</p>
+      <p class="small dim">Made by Narendra Sahu as a personal project, for security people who want to use their travel time well. Views are the author's own. Not affiliated with or endorsed by OWASP, MITRE or any company named on a card. Cards describe attacks for defence and learning only.</p>
       <p class="small dim">Method: each card is written from the linked sources. Where only press or vendor write-ups exist, the source is marked secondary. Figures quoted from an AI lab or a vendor are that organisation's own claims unless a card says they were independently tested.</p>
-      <p class="small dim">Content version 2027.01d, app v0.10, last reviewed against the sources below on 1 Jan 2027. Found an error? Note the card code, such as AI-INC Y01, and send it to the author.</p>
+      <p class="small dim">Content version 2027.01d, app v0.11, last reviewed against the sources below on 1 Jan 2027. Found an error? Note the card code, such as AI-INC Y01, and send it to the author.</p>
       <p class="small dim" id="aboutInst" style="display:none">Offline on a phone: open this page once while online, then add it to your home screen. In Safari tap Share, then Add to Home Screen. In Chrome open the menu and choose Install app. It then opens with no connection, and your progress stays on the device.</p>
       <p class="small dim">No sound on an iPhone? Check the ring and silent switch. On a keyboard: 1 to 4 answer, Space flips and moves on, arrow keys page through a deck, Esc goes back.</p>
       <ul id="srcList" style="padding-left:18px"></ul>
@@ -1656,8 +1656,8 @@ function finish(){
     const b=el("button","miss",DK[c.c].code+" · "+c.t); b.onclick=()=>{ sfx.tap(); openDeck(c.c,c.id); }; mb.appendChild(b); });
   const grid=R.res.slice(0,R.n).map(x=>x==="r"?"\u{1F7E9}":x==="w"?"\u{1F7E5}":"\u2B1C").join("");
   const missT=R.miss.length?qById[R.miss[0]].card.t:"";
-  resultText="Tradecraft Deck "+(R.mode==="daily"?"#"+R.draw:"practice")+" · "+R.right+"/"+total+"\n"+grid+(missT?"\nMissed: "+missT:"")+(R.mode==="daily"&&st?"\nStreak "+st:"")
-    +"\n"+(SHARE_URL||"Daily cards on AI-era attack and defence.");
+  resultText="AI Security Cards "+(R.mode==="daily"?"#"+R.draw:"practice")+" · "+R.right+"/"+total+"\n"+grid+(missT?"\nMissed: "+missT:"")+(R.mode==="daily"&&st?"\nStreak "+st:"")
+    +"\n"+(SHARE_URL||"Offline cards for travel time.");
   $("copyBtn").textContent="Copy result";
   if(up){ sfx.rank(); buzz([20,40,20,40,60]); } else if(pct>=80){ sfx.win(); buzz([16,50,16,50,40]); } else sfx.done();
   R=null; go("done",$("rGrade"));

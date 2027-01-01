@@ -2,7 +2,7 @@
 
 ## What this project is
 
-Tradecraft Deck is a static web page. It has no backend, no accounts, no analytics and no third-party scripts. Progress is kept in the browser's local storage on your device and is never sent anywhere. The only network requests are the ones your browser makes when you tap a source link on a card.
+AI Security Cards is a static web page. It has no backend, no accounts, no analytics and no third-party scripts. Progress is kept in the browser's local storage on your device and is never sent anywhere. The only network requests are the ones your browser makes when you tap a source link on a card.
 
 The optional service worker (`sw.js`) caches the project's own files so the game opens offline. It does not handle requests to other sites.
 

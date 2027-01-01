@@ -1,6 +1,11 @@
 # Changelog
 
-All notable changes to Tradecraft Deck are listed here, newest first. The app version (v0.x) covers the game itself. The content version (for example 2026.12e) covers the cards and is shown under "About and sources" in the game.
+All notable changes to AI Security Cards are listed here, newest first. The app version (v0.x) covers the game itself. The content version (for example 2026.12e) covers the cards and is shown under "About and sources" in the game.
+
+## v0.11 (January 2027)
+
+- Renamed to AI Security Cards, a plain name that says what it is. Saved progress carries over.
+- The description now leads with offline use on a phone.
 
 ## v0.10 (January 2027)
 

@@ -1,0 +1,59 @@
+name: Card correction
+description: Report a factual error, a broken source link or an unclear question on a card.
+title: "[Correction] "
+labels: ["correction"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for checking the cards. A correction needs a source, so that the fix can be verified.
+        Please do not use this form for security reports. See SECURITY.md.
+  - type: input
+    id: card
+    attributes:
+      label: Card code
+      description: Shown at the top of the card, for example AI-INC Y01 or MCP M01.
+      placeholder: AI-INC Y01
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is wrong?
+      options:
+        - A fact on the card is wrong or out of date
+        - A source link is broken or points to the wrong page
+        - The question or an answer option is wrong or ambiguous
+        - The explanation is wrong or unclear
+        - Spelling, grammar or wording
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: What the card says now
+      description: Copy the sentence or option in question.
+    validations:
+      required: true
+  - type: textarea
+    id: proposed
+    attributes:
+      label: What it should say
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source for the correction
+      description: A link to a primary source if one exists (the vendor advisory, the paper, the standard). Say so if the source is press or a vendor write-up.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Content version
+      description: Shown under "About and sources" on the home screen.
+      placeholder: "2026.12d"
+    validations:
+      required: false

@@ -1,0 +1,94 @@
+name: New card
+description: Propose a new card. You do not need to write code, only the content and its source.
+title: "[New card] "
+labels: ["new card"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please read CONTRIBUTING.md first. Every card needs at least one source, and the card must be written in your own words.
+        Cards describe attacks for defence and learning only. Do not include working exploit steps.
+  - type: dropdown
+    id: deck
+    attributes:
+      label: Deck
+      options:
+        - AI-driven incidents, 2025 to 2026 (AI-INC)
+        - AI cyber models of 2026 (MDL)
+        - AI attack frameworks (AOF)
+        - Breaches and supply chain, 2026 (BRC-26)
+        - OWASP Agentic Top 10 (ASI)
+        - OWASP LLM Top 10 (LLM)
+        - MCP and AI supply chain (MCP)
+        - Defender's playbook (DEF)
+        - Not sure
+    validations:
+      required: true
+  - type: input
+    id: title
+    attributes:
+      label: Card title
+      description: Short, in sentence case.
+    validations:
+      required: true
+  - type: input
+    id: date
+    attributes:
+      label: Date of the event (story cards only)
+      placeholder: June 2025
+    validations:
+      required: false
+  - type: textarea
+    id: body
+    attributes:
+      label: Card text
+      description: |
+        Story card: three short sections, usually "What happened", "How" and "Lesson".
+        Concept card: "What it is" and "What to do".
+        Aim for under a minute of reading.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources
+      description: One link per line, primary sources first. Mark press or vendor write-ups as secondary. Say whose claim any figure is.
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: Scenario question
+      description: A situation a security professional could meet at work, not a recall question.
+    validations:
+      required: true
+  - type: textarea
+    id: options
+    attributes:
+      label: Four answer options
+      description: Put the correct option first. All four should be plausible and of similar length.
+      placeholder: |
+        1. (correct)
+        2.
+        3.
+        4.
+    validations:
+      required: true
+  - type: textarea
+    id: explanation
+    attributes:
+      label: Explanation
+      description: One or two sentences shown after the answer, saying why the correct option is right.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: The text is my own wording, not copied from a source.
+          required: true
+        - label: I have read every source I linked.
+          required: true
+        - label: The card contains no working exploit steps.
+          required: true

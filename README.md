@@ -2,7 +2,9 @@
 
 **AI security cards for offline travel.**
 
-I made this so that security people can use their travel time productively. It is available offline on your phone or laptop, so you can go through it on a flight. 117 short cards on the AI attacks and defences of 2026, each one linked to its source, and five questions a day. Free, no login, no tracking.
+This is a way to use your time productively, especially in places where you don't have internet. Maybe a flight. Instead of just killing your time, you can go through these cards and understand what happened in security throughout 2026, until 31st December.
+
+117 short cards, each one linked to its source, and five questions a day. Free, no login, no tracking.
 
 ![Four phone screens from the game: the home screen with its decks and today's draw, a card about the EchoLeak incident, an answered question with its explanation and the lesson from the card, and a 5 out of 5 result screen](docs/hero.png)
 
@@ -12,13 +14,17 @@ I made this so that security people can use their travel time productively. It i
 
 <img src="docs/demo.gif" width="270" alt="Animated walk-through: the home screen, a face-down quiz card, the question, a correct answer with its explanation, a second question and the result screen">
 
+## Why I made it
+
+I was on a flight. A couple of months back I had made a meditation app for travel, but I never published it. Then I thought, there are other productive things we can do on our flights, in our travel.
+
+Obviously, that is family time. But if your kids are sleeping and you have time, the first best thing you can do is meditate, and the second best thing you can do is learn something. Offline.
+
 ## Who it is for
 
-- Security architects, engineers, SOC analysts and incident responders who need to keep up with AI-driven attacks and the risks of AI systems.
-- GRC, risk and audit staff who review AI assistants, agents and MCP integrations.
-- Team leads who want a five-minute daily habit for a security team.
+Anyone who is working in security and has to work on incidents. You have to be aware of what is happening in the cybersecurity field, so that you can act accordingly: the various types of attacks that are happening, and the various types of models that are coming in the market.
 
-It assumes working security knowledge. It is not an introduction to security or to machine learning.
+So it is mainly for cybersecurity people. If you are not in cyber you can always learn from it, although it might not be very useful for you.
 
 ## What is inside
 
@@ -92,7 +98,7 @@ More screenshots are in [`docs/`](docs/).
 Accuracy is the point of the project. If a card is wrong, out of date or unclear:
 
 1. Note the card code shown at the top of the card, such as `AI-INC · I01`.
-2. Open an issue with the **Card correction** form.
+2. [Open an issue](https://github.com/SahuNarendra/ai-security-cards/issues/new/choose) with the **Card correction** form.
 3. Include a link that supports the correction.
 
 Card ids never change, so a report stays valid across versions.

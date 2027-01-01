@@ -1,7 +1,7 @@
 /* AI Security Cards service worker.
    Keeps a copy of the app on the device so it opens with no connection.
    Change CACHE whenever index.html is released, so old copies are removed. */
-const CACHE = "ai-security-cards-2027.01e";
+const CACHE = "ai-security-cards-2027.01f";
 const SHELL = ["./", "./index.html", "./manifest.webmanifest", "./icons/icon-192.png", "./icons/icon-512.png"];
 
 self.addEventListener("install", (event) => {

@@ -21,6 +21,7 @@ body:
         - OWASP LLM Top 10 (LLM)
         - MCP and AI supply chain (MCP)
         - Defender's playbook (DEF)
+        - Post-quantum cryptography (PQC)
         - Not sure
     validations:
       required: true

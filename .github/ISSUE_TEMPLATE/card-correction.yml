@@ -54,6 +54,6 @@ body:
     attributes:
       label: Content version
       description: Shown under "About and sources" on the home screen.
-      placeholder: "2026.12d"
+      placeholder: "2027.01e"
     validations:
       required: false

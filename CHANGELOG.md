@@ -4,6 +4,13 @@ All notable changes to AI Security Cards are listed here, newest first. The app 
 
 ## v0.11 (January 2027)
 
+Content version 2027.01e, after an independent end-to-end review of the public release.
+
+- Documentation brought into line with the game: source counts, nine decks, the post-quantum deck in the contributor guide and issue form.
+- Timeline mode no longer treats a "checked on" date as an event date.
+- Install hint worded correctly for iPad and for laptops.
+- Changi Airport card: removed a detail the cited sources did not clearly support.
+
 - Renamed to AI Security Cards, a plain name that says what it is. Saved progress carries over.
 - The description now leads with offline use on a phone.
 
@@ -13,7 +20,7 @@ Content version 2027.01d.
 
 - Renamed from Machine Speed to Tradecraft Deck, because an unrelated public project already uses the earlier name in the same field. Saved progress carries over.
 - Licence files added: MIT for the code, CC BY 4.0 for the card text and images.
-- An independent fact-check of the 17 newest cards led to eight wording corrections, including the SerDia, MAI Cyber and RBI cards.
+- An independent AI fact-check of the 17 newest cards led to eight wording corrections, including the SerDia, MAI Cyber and RBI cards.
 - Phone first: the hosted page now offers to install to the home screen, with steps for Safari and Chrome, and opens offline after one online visit.
 
 ## v0.9 (January 2027)
@@ -24,7 +31,7 @@ Content version 2027.01b.
 - Microsoft's MAI Cyber models added to the AI cyber models deck.
 - Nine more 2026 cards: the joint advisory on model distillation, the Gemini 4 code theft, NSA's MCP guidance, the FBI announcement of 5 December, a voice-clone fraud case, Microsoft's "Behind the prompts" report, the SerDia updater compromise, CERT-In's AI audit guidelines, and India's RBI guidance and MeitY consultation.
 - Updates to older cards from primary sources: GPT-6.2 Cyber, Semantic Kernel dates and fixed versions, the TanStack postmortem, Microsoft's ARTEX host count, the MITRE ATLAS expansion and the UI-TARS timeline.
-- An independent fact-check of the 21 cards added in v0.8 found no errors; four precision fixes applied.
+- An independent AI fact-check of the 21 cards added in v0.8 found no errors; four precision fixes applied.
 - The game now has nine decks, 117 cards and 120 questions.
 
 ## v0.8 (January 2027)

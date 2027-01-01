@@ -12,7 +12,7 @@ You can contribute in two ways:
 Everything is in `index.html`, inside the one `<script>` block, as three constants:
 
 - `const U`: the sources.
-- `const DECKS`: the eight decks.
+- `const DECKS`: the nine decks.
 - `const CARDS`: the cards and their questions.
 
 There is no build step. Edit the file, open it in a browser to see the result, and run the validator.
@@ -36,7 +36,7 @@ CSA:["CSA","Cloud Security Alliance, MCP Tool Poisoning and Rug Pull Attacks (Ma
 | Field | Required | Meaning |
 | --- | --- | --- |
 | `id` | yes | Unique id: one lower-case letter and two digits, such as `m01`. Never change or reuse an id. Saved progress and error reports depend on it. |
-| `c` | yes | Deck key. One of `incident`, `mdl`, `aof`, `y2026`, `agentic`, `llm`, `mcp`, `def`. |
+| `c` | yes | Deck key. One of `incident`, `mdl`, `aof`, `y2026`, `agentic`, `llm`, `mcp`, `def`, `pqc`. |
 | `s` | yes | Array of one or more source keys from `U`. Put the primary source first. |
 | `t` | yes | Title, in sentence case. |
 | `d` | story cards | Date of the event as text, such as `"June 2025"` or `"September to November 2025"`. |

@@ -7,6 +7,9 @@ authors:
   - family-names: "Sahu"
     given-names: "Narendra"
 version: "0.11"
+license: MIT
+repository-code: "https://github.com/SahuNarendra/ai-security-cards"
+url: "https://sahunarendra.github.io/ai-security-cards/"
 keywords:
   - "AI security"
   - "security education"

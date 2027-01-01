@@ -12,7 +12,7 @@ This is a way to use your time productively, especially in places where you don'
 
 **On a laptop:** use the same link, or download [`index.html`](index.html) and open it in any modern browser. That one file is the whole game. No account, no tracking, no build step. Keys 1 to 4 answer, Space flips and moves on.
 
-<img src="docs/demo.gif" width="270" alt="Animated walk-through: the home screen, a face-down quiz card, the question, a correct answer with its explanation, a second question and the result screen">
+<img src="docs/demo.gif" width="270" alt="Animated walk-through: the home screen, a face-down quiz card, the question, a correct answer with its explanation, the lesson from the card, the result screen, timeline mode and a card">
 
 ## Why I made it
 
@@ -28,7 +28,7 @@ So it is mainly for cybersecurity people. If you are not in cyber you can always
 
 ## What is inside
 
-Content version 2027.01d, app v0.11: 9 decks, 117 cards, 120 questions, 145 linked sources (24 marked as secondary reporting).
+Content version 2027.01e, app v0.11: 9 decks, 117 cards, 120 questions, 145 linked sources (24 marked as secondary reporting).
 
 | Deck | Code | Cards | Questions |
 | --- | --- | ---: | ---: |
@@ -37,7 +37,7 @@ Content version 2027.01d, app v0.11: 9 decks, 117 cards, 120 questions, 145 link
 | AI attack frameworks | AOF | 12 | 12 |
 | Breaches and supply chain, 2026 | BRC-26 | 9 | 9 |
 | OWASP Agentic Top 10 | ASI | 12 | 12 |
-| OWASP LLM Top 10 (2026 edition) | LLM | 14 | 14 |
+| OWASP LLM Top 10 | LLM | 14 | 14 |
 | MCP and AI supply chain | MCP | 11 | 11 |
 | Defender's playbook | DEF | 18 | 18 |
 | Post-quantum cryptography | PQC | 7 | 7 |
@@ -53,7 +53,7 @@ There are two kinds of card. Story cards cover an event in three short sections:
 
 | Face-down card | Timeline | Light theme |
 | --- | --- | --- |
-| <img src="docs/screenshot-quiz-face-down.png" width="230" alt="A face-down quiz card from the AI-INC deck with the hint Tap to flip, question 1 of 5"> | <img src="docs/screenshot-timeline.png" width="230" alt="Timeline mode: four event titles, two of them already numbered 1 and 2"> | <img src="docs/screenshot-home-light.png" width="230" alt="The home screen in the light theme, showing today's draw and the deck grid"> |
+| <img src="docs/screenshot-quiz-face-down.png" width="230" alt="A face-down quiz card from the AI-INC deck with the hint Tap to flip, question 1 of 5"> | <img src="docs/screenshot-timeline.png" width="230" alt="Timeline mode after the reveal: four event titles numbered in the order tapped, each with its date"> | <img src="docs/screenshot-home-light.png" width="230" alt="The home screen in the light theme, showing today's draw and the deck grid"> |
 
 More screenshots are in [`docs/`](docs/).
 
@@ -89,7 +89,7 @@ More screenshots are in [`docs/`](docs/).
 
 - Every card is written from the sources it links, in the author's own words. A card without a source is not accepted, and the validation script enforces this.
 - Primary sources come first: the vendor advisory, the paper, the standard, the organisation's own report.
-- Where only press or vendor write-ups exist, the source is marked as secondary reporting. In the data, a source label that ends in `*` is secondary. 17 of the 70 sources are marked this way.
+- Where only press or vendor write-ups exist, the source is marked as secondary reporting. In the data, a source label that ends in `*` is secondary. 24 of the 145 sources are marked this way.
 - Figures quoted from an AI lab or a vendor are that organisation's own claims unless a card says they were independently tested.
 - The content version and the date it was last checked against the sources are shown under "About and sources" in the game.
 
@@ -152,7 +152,7 @@ Cards describe attacks for defence and learning only. They contain no working ex
 ## Licence
 
 - Code (`index.html` outside the card data, `tools/`, `sw.js`, the workflow): MIT.
-- Card text, questions and explanations: Creative Commons Attribution 4.0 International (CC BY 4.0).
+- Card text, questions, explanations and the images under `docs/`: Creative Commons Attribution 4.0 International (CC BY 4.0).
 
 If you reuse the cards, credit "AI Security Cards by Narendra Sahu" and link to this repository.
 

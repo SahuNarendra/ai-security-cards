@@ -18,7 +18,6 @@
 <meta property="og:title" content="AI Security Cards: offline, for travel">
 <meta property="og:description" content="Works fully offline, so you can use it on a flight. Sourced cards and five questions a day. No login, no tracking.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='5' fill='%230A0F24'/%3E%3Cpath d='M12 4 6 6.5v5c0 4 2.6 6.8 6 8 3.4-1.2 6-4 6-8v-5L12 4z' fill='none' stroke='%23FFB02E' stroke-width='1.8'/%3E%3C/svg%3E">
-<meta name="claude:search" content="AI Security Cards is a set of security knowledge cards with a daily quiz. You open a colour-coded deck, such as AI-driven incidents, the AI cyber models of 2026, the OWASP agentic risks or post-quantum cryptography, and read one card at a time: what happened, how, and the lesson, each with its sources. A daily draw of five face-down question cards uses spaced repetition, with XP, ranks, a streak and a result you can copy. Dark or light mobile layout with collectible-style cards and soft sound effects, like a flashcard or trivia card game.">
 <style>
   :root{color-scheme:dark;--sky:#0A0F24;--panel:#161D45;--panel2:#1F2857;--line:#3A4585;--edge:#8492E0;--ink:#F4F6FF;--dim:#C3CAEA;
     --amber:#FFB02E;--amber-deep:#E89A2B;--acc:#FFC46E;--mint:#5EEAA5;--coral:#FF7A6E;--deck:#FFB02E;--on-deck:#0B1022;--tint:14%;
@@ -111,7 +110,7 @@
       <summary>About and sources</summary>
       <p class="small dim">Made by <a href="https://www.linkedin.com/in/nscyb/" target="_blank" rel="noopener" style="color:var(--acc)">Narendra Sahu</a> as a personal project, so that you can use your time productively where you don't have internet. Views are the author's own. Not affiliated with or endorsed by OWASP, MITRE or any company named on a card. Cards describe attacks for defence and learning only.</p>
       <p class="small dim">Method: each card is written from the linked sources. Where only press or vendor write-ups exist, the source is marked secondary. Figures quoted from an AI lab or a vendor are that organisation's own claims unless a card says they were independently tested.</p>
-      <p class="small dim">Content version 2027.01d, app v0.11, last reviewed against the sources below on 1 Jan 2027. Found an error? Note the card code, such as AI-INC Y01, and <a href="https://github.com/SahuNarendra/ai-security-cards/issues/new/choose" target="_blank" rel="noopener" style="color:var(--acc)">open an issue on GitHub</a>.</p>
+      <p class="small dim">Content version 2027.01e, app v0.11, last reviewed against the sources below on 1 Jan 2027. Found an error? Note the card code, such as AI-INC Y01, and <a href="https://github.com/SahuNarendra/ai-security-cards/issues/new/choose" target="_blank" rel="noopener" style="color:var(--acc)">open an issue on GitHub</a>.</p>
       <p class="small dim" id="aboutInst" style="display:none">Offline on a phone: open this page once while online, then add it to your home screen. In Safari tap Share, then Add to Home Screen. In Chrome open the menu and choose Install app. It then opens with no connection, and your progress stays on the device.</p>
       <p class="small dim">No sound on an iPhone? Check the ring and silent switch. On a keyboard: 1 to 4 answer, Space flips and moves on, arrow keys page through a deck, Esc goes back.</p>
       <ul id="srcList" style="padding-left:18px"></ul>
@@ -820,9 +819,9 @@ const CARDS=[
   o:["Rotate every secret on the runner, since code ran at start-up","No action is needed, because the package was never imported","Uninstall it and pin the previous version in the lockfile","Rotate only the Azure keys the agent framework would have used"],
   x:"A .pth file runs whenever Python starts, with or without an import. Anything readable on that host should be treated as taken."},
  {id:"y10",c:"y2026",s:["STING","TNW"],d:"December 2026",t:"Changi Airport: passenger passport data taken",
-  b:[["What happened","Changi Airport Group said passport information of about 1.7 million passengers was exfiltrated from a cloud environment. The activity was detected on 6 December."],
+  b:[["What happened","Changi Airport Group said passport information of about 1.7 million passengers was exfiltrated. The activity was detected on 6 December."],
      ["Lesson","Identity documents cannot be rotated like passwords. Keep passport data for as short a time as you can, in as few places as you can."]],
-  q:"Passport data for about 1.7 million passengers was taken from a cloud environment. Why is the usual breach advice weaker here than for passwords?",
+  q:"Passport data for about 1.7 million passengers was taken in a breach. Why is the usual breach advice weaker here than for passwords?",
   o:["A passport number cannot be rotated the way a password can","A passport number is not classed as personal data in most law","A passport number has no value to a criminal on its own","A passport number is already printed on boarding passes"],
   x:"You cannot reset an identity document. The control sits upstream: keep less, for less time, in fewer places."},
  {id:"y14",c:"y2026",s:["HACKED"],d:"2026 in numbers",t:"The third-party pattern",
@@ -1237,7 +1236,7 @@ const RANKS=[[0,"Reader"],[200,"Analyst"],[600,"Responder"],[1400,"Hunter"],[280
 function dayNum(d){d=d||new Date(); return Math.floor((d.getTime()-d.getTimezoneOffset()*60000)/864e5);}
 let TODAY=dayNum();
 const DAY0=dayNum(new Date(2026,11,31,12))-1;      /* draw #1 is 31 December 2026 */
-const SHARE_URL="https://sahunarendra.github.io/ai-security-cards/";                                 /* set to the public page address once there is one */
+const SHARE_URL="https://sahunarendra.github.io/ai-security-cards/";                                 /* the public page, added to copied results */
 function rng(seed){ let a=seed>>>0; return function(){ a=a+0x6D2B79F5|0; let t=Math.imul(a^a>>>15,1|a); t=t+Math.imul(t^t>>>7,61|t)^t; return ((t^t>>>14)>>>0)/4294967296; }; }
 
 /* ---------- storage (same key since v0.1; older or damaged saves are repaired on load) ---------- */
@@ -1428,9 +1427,9 @@ let deferred=null;
 function paintInst(){
   const ok=hosted()&&!standalone()&&S.inst!==1; $("instBox").style.display=ok?"":"none"; $("aboutInst").style.display=hosted()?"":"none";
   if(!ok) return;
-  const ios=/iphone|ipad|ipod/i.test(navigator.userAgent);
+  const ua=navigator.userAgent, ios=/iphone|ipad|ipod/i.test(ua)||(/macintosh/i.test(ua)&&navigator.maxTouchPoints>1), phone=ios||/android|mobile/i.test(ua);
   $("instBtn").style.display=deferred?"":"none";
-  $("instText").textContent=deferred?"Install it to your home screen. It then opens with no connection.":ios?"In Safari, tap Share, then Add to Home Screen. It then opens with no connection.":"Open your browser menu and choose Install app or Add to Home Screen. It then opens with no connection.";
+  $("instText").textContent=deferred?"Install it to your home screen. It then opens with no connection.":ios?"In Safari, tap Share, then Add to Home Screen. It then opens with no connection.":phone?"Open your browser menu and choose Install app or Add to Home Screen. It then opens with no connection.":"On a laptop, install it from the address bar if your browser offers that, or just keep this tab open. On a phone, add it to your home screen.";
 }
 window.addEventListener("beforeinstallprompt",e=>{ e.preventDefault(); deferred=e; paintInst(); });
 window.addEventListener("appinstalled",()=>{ deferred=null; S.inst=1; save(); paintInst(); });
@@ -1689,7 +1688,7 @@ function whenKey(d){
   const day=s.slice(0,at).match(/(\d{1,2})\s*$/);
   return {ym:Number(y[0])*100+m, key:Number(y[0])*10000+m*100+(day?Number(day[1]):0)};
 }
-const DATED=CARDS.filter(c=>!/ to | and /.test(String(c.d||""))).map(c=>({c:c,w:whenKey(c.d)})).filter(x=>x.w);
+const DATED=CARDS.filter(c=>!/ to | and |^Checked|^As of/.test(String(c.d||""))).map(c=>({c:c,w:whenKey(c.d)})).filter(x=>x.w);
 let T=null; /* {round,score,set,sel,done} */
 function tlDeal(){
   const pool=shuffle(DATED.slice()), set=[], seen={};

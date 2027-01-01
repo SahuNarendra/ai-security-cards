@@ -20,7 +20,7 @@ It assumes working security knowledge. It is not an introduction to security or 
 
 ## What is inside
 
-Content version 2027.01c, app v0.10: 9 decks, 117 cards, 120 questions, 145 linked sources (24 marked as secondary reporting).
+Content version 2027.01d, app v0.10: 9 decks, 117 cards, 120 questions, 145 linked sources (24 marked as secondary reporting).
 
 | Deck | Code | Cards | Questions |
 | --- | --- | ---: | ---: |

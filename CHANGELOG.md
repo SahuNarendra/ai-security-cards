@@ -4,10 +4,11 @@ All notable changes to Tradecraft Deck are listed here, newest first. The app ve
 
 ## v0.10 (January 2027)
 
-Content version 2027.01c.
+Content version 2027.01d.
 
 - Renamed from Machine Speed to Tradecraft Deck, because an unrelated public project already uses the earlier name in the same field. Saved progress carries over.
 - Licence files added: MIT for the code, CC BY 4.0 for the card text and images.
+- An independent fact-check of the 17 newest cards led to eight wording corrections, including the SerDia, MAI Cyber and RBI cards.
 - Phone first: the hosted page now offers to install to the home screen, with steps for Safari and Chrome, and opens offline after one online visit.
 
 ## v0.9 (January 2027)

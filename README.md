@@ -2,11 +2,11 @@
 
 **AI security cards for offline travel.**
 
-I built this for security people who want to use their travel time well. It works fully offline on your phone or laptop, so you can go through it on a flight. 117 short cards on the AI attacks and defences of 2026, each one linked to its source, and five questions a day. Free, no login, no tracking.
+I made this so that security people can use their travel time productively. It is available offline on your phone or laptop, so you can go through it on a flight. 117 short cards on the AI attacks and defences of 2026, each one linked to its source, and five questions a day. Free, no login, no tracking.
 
 ![Four phone screens from the game: the home screen with its decks and today's draw, a card about the EchoLeak incident, an answered question with its explanation and the lesson from the card, and a 5 out of 5 result screen](docs/hero.png)
 
-**Play it on your phone:** open `https://SahuNarendra.github.io/ai-security-cards/` once while you are online, then add it to your home screen. In Safari tap Share, then Add to Home Screen. In Chrome open the menu and choose Install app. From then on it opens with no connection, for example on a flight, and your progress stays on the device. (The link is live when GitHub Pages is enabled for this repository.)
+**Play it on your phone:** open https://sahunarendra.github.io/ai-security-cards/ once while you are online, then add it to your home screen. In Safari tap Share, then Add to Home Screen. In Chrome open the menu and choose Install app. From then on it opens with no connection, for example on a flight, and your progress stays on the device.
 
 **On a laptop:** use the same link, or download [`index.html`](index.html) and open it in any modern browser. That one file is the whole game. No account, no tracking, no build step. Keys 1 to 4 answer, Space flips and moves on.
 
